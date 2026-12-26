@@ -1,0 +1,557 @@
+name = "newhouse"
+version = "0.4.0"
+defaultTargets = ["NewhouseAudit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "AffineCantor"
+
+[[lean_lib]]
+name = "AmbientCrossUpdate"
+
+[[lean_lib]]
+name = "AsymptoticSections"
+
+[[lean_lib]]
+name = "AsymptoticTilt"
+
+[[lean_lib]]
+name = "AxisChart"
+
+[[lean_lib]]
+name = "BaseDiffeo"
+
+[[lean_lib]]
+name = "BigChart"
+
+[[lean_lib]]
+name = "BinaryInterval"
+
+[[lean_lib]]
+name = "BoundedDistortion"
+
+[[lean_lib]]
+name = "CantorRefinement"
+
+[[lean_lib]]
+name = "ChartAction"
+
+[[lean_lib]]
+name = "ChartBaire"
+
+[[lean_lib]]
+name = "ChartDensity"
+
+[[lean_lib]]
+name = "ChartJets"
+
+[[lean_lib]]
+name = "ChartLift"
+
+[[lean_lib]]
+name = "ChartModel"
+
+[[lean_lib]]
+name = "ChartProduct"
+
+[[lean_lib]]
+name = "ChartSmall"
+
+[[lean_lib]]
+name = "ChartTests"
+
+[[lean_lib]]
+name = "ChartTransport"
+
+[[lean_lib]]
+name = "ChartTransportLinear"
+
+[[lean_lib]]
+name = "ClassicalNewhouse1996"
+
+[[lean_lib]]
+name = "ClassicalTheorem"
+
+[[lean_lib]]
+name = "Closing"
+
+[[lean_lib]]
+name = "CompactManifold"
+
+[[lean_lib]]
+name = "ConcreteLoop"
+
+[[lean_lib]]
+name = "ContactTilt"
+
+[[lean_lib]]
+name = "CoupledGap"
+
+[[lean_lib]]
+name = "CrossHorseshoe"
+
+[[lean_lib]]
+name = "DiffeoBaire"
+
+[[lean_lib]]
+name = "DiffeoJets"
+
+[[lean_lib]]
+name = "DiffeoTopology"
+
+[[lean_lib]]
+name = "DilationIsotopy"
+
+[[lean_lib]]
+name = "DyadicLayers"
+
+[[lean_lib]]
+name = "DynamicalCantor"
+
+[[lean_lib]]
+name = "DynamicalContacts"
+
+[[lean_lib]]
+name = "ExplicitBands"
+
+[[lean_lib]]
+name = "FiniteBranchThickness"
+
+[[lean_lib]]
+name = "FirstHorseshoeSlope"
+
+[[lean_lib]]
+name = "FlexApprox"
+
+[[lean_lib]]
+name = "FlexBase"
+
+[[lean_lib]]
+name = "FlexClosing"
+
+[[lean_lib]]
+name = "FlexCode"
+
+[[lean_lib]]
+name = "FlexCompare"
+
+[[lean_lib]]
+name = "FlexCone"
+
+[[lean_lib]]
+name = "FlexCross"
+
+[[lean_lib]]
+name = "FlexCylinders"
+
+[[lean_lib]]
+name = "FlexDerivative"
+
+[[lean_lib]]
+name = "FlexField"
+
+[[lean_lib]]
+name = "FlexForward"
+
+[[lean_lib]]
+name = "FlexGate"
+
+[[lean_lib]]
+name = "FlexHolonomy"
+
+[[lean_lib]]
+name = "FlexInverse"
+
+[[lean_lib]]
+name = "FlexJets"
+
+[[lean_lib]]
+name = "FlexLamination"
+
+[[lean_lib]]
+name = "FlexLimit"
+
+[[lean_lib]]
+name = "FlexMap"
+
+[[lean_lib]]
+name = "FlexNeighborhood"
+
+[[lean_lib]]
+name = "FlexOrbit"
+
+[[lean_lib]]
+name = "FlexPlacement"
+
+[[lean_lib]]
+name = "FlexPlaques"
+
+[[lean_lib]]
+name = "FlexProduct"
+
+[[lean_lib]]
+name = "FlexRank"
+
+[[lean_lib]]
+name = "FlexRegion"
+
+[[lean_lib]]
+name = "FlexRun"
+
+[[lean_lib]]
+name = "FlexSecants"
+
+[[lean_lib]]
+name = "FlexSlopes"
+
+[[lean_lib]]
+name = "FlexSupport"
+
+[[lean_lib]]
+name = "FlexTree"
+
+[[lean_lib]]
+name = "FlexWord"
+
+[[lean_lib]]
+name = "FoldedDomain"
+
+[[lean_lib]]
+name = "GateGeometry"
+
+[[lean_lib]]
+name = "GermChart"
+
+[[lean_lib]]
+name = "GraphAmbient"
+
+[[lean_lib]]
+name = "GraphCenter"
+
+[[lean_lib]]
+name = "GraphCore"
+
+[[lean_lib]]
+name = "GraphData"
+
+[[lean_lib]]
+name = "GraphDifferentials"
+
+[[lean_lib]]
+name = "GraphError"
+
+[[lean_lib]]
+name = "GraphHorizontal"
+
+[[lean_lib]]
+name = "GraphInvariant"
+
+[[lean_lib]]
+name = "GraphInverse"
+
+[[lean_lib]]
+name = "GraphLimit"
+
+[[lean_lib]]
+name = "GraphLocal"
+
+[[lean_lib]]
+name = "GraphLoop"
+
+[[lean_lib]]
+name = "GraphNormal"
+
+[[lean_lib]]
+name = "GraphProject"
+
+[[lean_lib]]
+name = "GraphRank"
+
+[[lean_lib]]
+name = "GraphRestriction"
+
+[[lean_lib]]
+name = "GraphSequence"
+
+[[lean_lib]]
+name = "GraphSplit"
+
+[[lean_lib]]
+name = "HolonomyThickness"
+
+[[lean_lib]]
+name = "HorseshoePlaques"
+
+[[lean_lib]]
+name = "JointRegularity"
+
+[[lean_lib]]
+name = "LayerParameters"
+
+[[lean_lib]]
+name = "LeafHolonomy"
+
+[[lean_lib]]
+name = "LeafTangencies"
+
+[[lean_lib]]
+name = "LeafTransport"
+
+[[lean_lib]]
+name = "LiftedBirth"
+
+[[lean_lib]]
+name = "LinkedAmbient"
+
+[[lean_lib]]
+name = "LinkedCoexistence"
+
+[[lean_lib]]
+name = "LinkedCore"
+
+[[lean_lib]]
+name = "LinkedFamily"
+
+[[lean_lib]]
+name = "LinkedItinerary"
+
+[[lean_lib]]
+name = "LinkedLoops"
+
+[[lean_lib]]
+name = "LinkedSinks"
+
+[[lean_lib]]
+name = "LinkedTangencies"
+
+[[lean_lib]]
+name = "LocalAttraction"
+
+[[lean_lib]]
+name = "LocalItinerary1996"
+
+[[lean_lib]]
+name = "LocalModel"
+
+[[lean_lib]]
+name = "LocalPerturbation"
+
+[[lean_lib]]
+name = "LocalThickness"
+
+[[lean_lib]]
+name = "LongExcursion"
+
+[[lean_lib]]
+name = "LoopTails"
+
+[[lean_lib]]
+name = "ManifoldPass"
+
+[[lean_lib]]
+name = "ModelPassage"
+
+[[lean_lib]]
+name = "ModelTransport"
+
+[[lean_lib]]
+name = "MovingSections"
+
+[[lean_lib]]
+name = "MovingTangency"
+
+[[lean_lib]]
+name = "Multipliers"
+
+[[lean_lib]]
+name = "NearCriticalHorseshoe"
+
+[[lean_lib]]
+name = "NearCriticalSlope"
+
+[[lean_lib]]
+name = "NearCriticalThickness"
+
+[[lean_lib]]
+name = "NewhouseGap"
+
+[[lean_lib]]
+name = "NonlinearBridge1996"
+
+[[lean_lib]]
+name = "NonlinearPass"
+
+[[lean_lib]]
+name = "NonlinearReturn1996"
+
+[[lean_lib]]
+name = "OneSidedLeaves"
+
+[[lean_lib]]
+name = "OpenDomain"
+
+[[lean_lib]]
+name = "OrbitTilt"
+
+[[lean_lib]]
+name = "ParabolaContact"
+
+[[lean_lib]]
+name = "ParameterInterval"
+
+[[lean_lib]]
+name = "PassConjugacy"
+
+[[lean_lib]]
+name = "PassRank"
+
+[[lean_lib]]
+name = "PatchLift"
+
+[[lean_lib]]
+name = "PhysicalLoop"
+
+[[lean_lib]]
+name = "ProductControls"
+
+[[lean_lib]]
+name = "ProductLift"
+
+[[lean_lib]]
+name = "ProtectedBirth"
+
+[[lean_lib]]
+name = "QuadraticBirth"
+
+[[lean_lib]]
+name = "QuadraticContact"
+
+[[lean_lib]]
+name = "QuadraticResidual"
+
+[[lean_lib]]
+name = "RankProfile"
+
+[[lean_lib]]
+name = "RankedBridges"
+
+[[lean_lib]]
+name = "RelativeSlope"
+
+[[lean_lib]]
+name = "Renewal"
+
+[[lean_lib]]
+name = "ReturnHorseshoe"
+
+[[lean_lib]]
+name = "ReturnUnfolding"
+
+[[lean_lib]]
+name = "RussianDiskTransport"
+
+[[lean_lib]]
+name = "RussianNonlinearChart"
+
+[[lean_lib]]
+name = "RussianRescaling2008"
+
+[[lean_lib]]
+name = "RussianTheorem"
+
+[[lean_lib]]
+name = "RussianThicknessChoice"
+
+[[lean_lib]]
+name = "RussianTransverseConnection"
+
+[[lean_lib]]
+name = "SaddleClosing"
+
+[[lean_lib]]
+name = "SaddlePassage"
+
+[[lean_lib]]
+name = "SecondOrderLeaves"
+
+[[lean_lib]]
+name = "ShiftDynamics"
+
+[[lean_lib]]
+name = "SignedDistortion"
+
+[[lean_lib]]
+name = "SinkPersistence"
+
+[[lean_lib]]
+name = "SmallSaddle"
+
+[[lean_lib]]
+name = "SmallSeries"
+
+[[lean_lib]]
+name = "SmoothCoexistence"
+
+[[lean_lib]]
+name = "SmoothFixedPoint"
+
+[[lean_lib]]
+name = "SmoothLocalization"
+
+[[lean_lib]]
+name = "SmoothQuadratic"
+
+[[lean_lib]]
+name = "StripBase"
+
+[[lean_lib]]
+name = "StripBirth"
+
+[[lean_lib]]
+name = "StripDomain"
+
+[[lean_lib]]
+name = "StripWords"
+
+[[lean_lib]]
+name = "SupportedLift"
+
+[[lean_lib]]
+name = "SurfaceNewhouse"
+
+[[lean_lib]]
+name = "SurvivorLeaves"
+
+[[lean_lib]]
+name = "TailCharts"
+
+[[lean_lib]]
+name = "TangentCorrection"
+
+[[lean_lib]]
+name = "TentSurvivor"
+
+[[lean_lib]]
+name = "TentThickness"
+
+[[lean_lib]]
+name = "Thickness"
+
+[[lean_lib]]
+name = "TransversalContacts"
+
+[[lean_lib]]
+name = "TransverseProjection"
+
+[[lean_lib]]
+name = "UniformChange"
+
+[[lean_lib]]
+name = "UniformSequenceJets"
+
+[[lean_lib]]
+name = "NewhouseAudit"

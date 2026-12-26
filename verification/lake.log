@@ -1,0 +1,371 @@
+⚠ [1/128] Replayed NewhouseGap
+warning: NewhouseGap.lean:141:5: unused variable `hs`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3/128] Replayed LocalThickness
+warning: LocalThickness.lean:132:21: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5/128] Replayed AffineCantor
+warning: AffineCantor.lean:26:23: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AffineCantor.lean:26:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AffineCantor.lean:29:24: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AffineCantor.lean:29:24: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6/128] Replayed SmoothFixedPoint
+warning: SmoothFixedPoint.lean:27:0: automatically included section variable(s) unused in theorem `SmoothFixedPoint.residual_bound`:
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SmoothFixedPoint.lean:27:49: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SmoothFixedPoint.lean:56:0: automatically included section variable(s) unused in theorem `SmoothFixedPoint.tangent_bound`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8/128] Replayed SecondOrderLeaves
+warning: SecondOrderLeaves.lean:37:0: automatically included section variable(s) unused in theorem `SmoothFixedPoint.derivative_operator_trial`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SecondOrderLeaves.lean:103:0: automatically included section variable(s) unused in theorem `SmoothFixedPoint.acceleration_bound`:
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SecondOrderLeaves.lean:103:53: unused variable `hP`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9/128] Replayed AmbientCrossUpdate
+warning: AmbientCrossUpdate.lean:36:8: automatically included section variable(s) unused in theorem `AmbientCrossUpdate.update_apply`:
+  [CompleteSpace A]
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AmbientCrossUpdate.lean:44:8: automatically included section variable(s) unused in theorem `_private.AmbientCrossUpdate.0.AmbientCrossUpdate.cross_norm_bound`:
+  [NormedSpace ℝ A]
+  [CompleteSpace A]
+  [NormedSpace ℝ B]
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ A] [CompleteSpace A] [NormedSpace ℝ B] [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AmbientCrossUpdate.lean:94:8: automatically included section variable(s) unused in theorem `_private.AmbientCrossUpdate.0.AmbientCrossUpdate.cross_dist_bound`:
+  [NormedSpace ℝ A]
+  [CompleteSpace A]
+  [NormedSpace ℝ B]
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ A] [CompleteSpace A] [NormedSpace ℝ B] [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [11/128] Replayed TentThickness
+warning: TentThickness.lean:51:32: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TentThickness.lean:104:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: TentThickness.lean:107:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: TentThickness.lean:229:42: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [12/128] Replayed CrossHorseshoe
+warning: CrossHorseshoe.lean:31:0: automatically included section variable(s) unused in theorem `CrossHorseshoe.mixed_dist`:
+  [CompleteSpace A]
+  [CompleteSpace B]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [CompleteSpace B] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CrossHorseshoe.lean:47:8: automatically included section variable(s) unused in theorem `CrossHorseshoe.CrossForm.update_apply`:
+  [CompleteSpace A]
+  [CompleteSpace B]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [CompleteSpace B] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CrossHorseshoe.lean:189:0: automatically included section variable(s) unused in theorem `SymbolicDensity.truncate_mem`:
+  [TopologicalSpace S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14/128] Replayed OneSidedLeaves
+warning: OneSidedLeaves.lean:241:0: automatically included section variable(s) unused in theorem `CrossHorseshoe.CrossForm.dual_representation`:
+  [CompleteSpace A]
+  [CompleteSpace B]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [CompleteSpace B] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15/128] Replayed NearCriticalHorseshoe
+warning: NearCriticalHorseshoe.lean:149:0: automatically included section variable(s) unused in theorem `NearCriticalHorseshoe.Model.inverse_eq`:
+  [CompleteSpace A]
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18/128] Replayed TransversalContacts
+warning: TransversalContacts.lean:145:8: automatically included section variable(s) unused in theorem `_private.TransversalContacts.0.NearCriticalHorseshoe.Model.cap_limit`:
+  [Fact (1 ≤ N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TransversalContacts.lean:152:8: automatically included section variable(s) unused in theorem `_private.TransversalContacts.0.NearCriticalHorseshoe.Model.cap_tail`:
+  [Fact (1 ≤ N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19/128] Replayed MovingSections
+warning: MovingSections.lean:39:0: automatically included section variable(s) unused in theorem `NearCriticalHorseshoe.motionDomain_open`:
+  [Fact (1 ≤ N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MovingSections.lean:64:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [20/128] Replayed RelativeSlope
+warning: RelativeSlope.lean:115:5: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:115:18: unused variable `hA`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:115:31: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:126:36: unused variable `hH`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:126:49: unused variable `hA`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:127:5: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:174:31: unused variable `hW`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:203:5: unused variable `hK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RelativeSlope.lean:203:18: unused variable `hδ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [22/128] Replayed NearCriticalSlope
+warning: NearCriticalSlope.lean:44:0: automatically included section variable(s) unused in theorem `NearCriticalHorseshoe.induced_secants`:
+  [Fact (1 ≤ N)]
+  [CompleteSpace A]
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ N)] [CompleteSpace A] [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NearCriticalSlope.lean:157:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: NearCriticalSlope.lean:181:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [23/128] Replayed LeafTransport
+warning: LeafTransport.lean:138:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: LeafTransport.lean:197:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [26/128] Replayed SinkPersistence
+warning: SinkPersistence.lean:66:8: automatically included section variable(s) unused in theorem `_private.SinkPersistence.0.Newhouse.StateC1.fixed_on_ball`:
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SinkPersistence.lean:154:8: automatically included section variable(s) unused in theorem `_private.SinkPersistence.0.Newhouse.eventually_distinct`:
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SinkPersistence.lean:237:8: automatically included section variable(s) unused in theorem `_private.SinkPersistence.0.Newhouse.orbit_rotate`:
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+  [CompleteSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup X] [NormedSpace ℝ X] [CompleteSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SinkPersistence.lean:252:0: automatically included section variable(s) unused in theorem `Newhouse.atLeast_of_infinite`:
+  [CompleteSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [44/128] Replayed LeafTangencies
+warning: LeafTangencies.lean:126:0: automatically included section variable(s) unused in theorem `LeafTangencies.LeafChart.crossing_of_derivative`:
+  [TopologicalSpace A]
+  [TopologicalSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace A] [TopologicalSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [46/128] Replayed ReturnUnfolding
+warning: ReturnUnfolding.lean:45:0: automatically included section variable(s) unused in theorem `Newhouse.CenteredReturn.remainder`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReturnUnfolding.lean:204:0: automatically included section variable(s) unused in theorem `Newhouse.Coexistence.witness`:
+  [BaireSpace P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BaireSpace P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [50/128] Replayed DynamicalCantor
+warning: DynamicalCantor.lean:317:6: 'change _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [51/128] Replayed LeafHolonomy
+warning: LeafHolonomy.lean:15:5: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [96/128] Replayed ChartTransportLinear
+warning: ChartTransportLinear.lean:18:0: automatically included section variable(s) unused in theorem `Newhouse.ManifoldTarget.transport_apply`:
+  [FiniteDimensional ℝ E]
+  [FiniteDimensional ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] [FiniteDimensional ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ChartTransportLinear.lean:30:0: automatically included section variable(s) unused in theorem `Newhouse.ManifoldTarget.continuous_transport`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ChartTransportLinear.lean:51:0: automatically included section variable(s) unused in theorem `Newhouse.ManifoldTarget.transport_join`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [105/128] Replayed FlexProduct
+warning: FlexProduct.lean:60:18: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [111/128] Replayed FlexJets
+warning: FlexJets.lean:16:8: automatically included section variable(s) unused in theorem `_private.FlexJets.0.LinkedHorseshoe.Flex.curry_one`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [145/172] Built GraphAmbient (5.2s)
+⚠ [149/172] Replayed SignedDistortion
+warning: SignedDistortion.lean:176:33: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [150/172] Replayed FiniteBranchThickness
+warning: FiniteBranchThickness.lean:133:17: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FiniteBranchThickness.lean:161:0: automatically included section variable(s) unused in theorem `FiniteBranchThickness.System.root_of_longer`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FiniteBranchThickness.lean:208:0: automatically included section variable(s) unused in theorem `FiniteBranchThickness.System.cut_inside`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [159/172] Replayed NearCriticalThickness
+warning: NearCriticalThickness.lean:229:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [167/185] Replayed RussianDiskTransport
+warning: RussianDiskTransport.lean:40:0: automatically included section variable(s) unused in theorem `RussianDiskTransport.CrossDisk.entry_contracts`:
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RussianDiskTransport.lean:164:13: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [169/185] Replayed RussianTransverseConnection
+warning: RussianTransverseConnection.lean:19:0: automatically included section variable(s) unused in theorem `RussianTransverseConnection.graph_crossing`:
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RussianTransverseConnection.lean:42:0: automatically included section variable(s) unused in theorem `RussianTransverseConnection.local_graph_crossing`:
+  [NormedAddCommGroup E]
+  [NormedSpace ℝ E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RussianTransverseConnection.lean:99:0: automatically included section variable(s) unused in theorem `RussianTransverseConnection.graph_transverse`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RussianTransverseConnection.lean:101:44: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [177/185] Built LocalModel (7.9s)
+✔ [178/185] Built ProductControls (12s)
+✔ [179/185] Built GraphCore (15s)
+✔ [180/185] Built ModelTransport (17s)
+✔ [181/185] Built GraphCenter (16s)
+✔ [182/185] Built GraphLocal (17s)
+✔ [183/185] Built ClassicalTheorem (12s)
+ℹ [184/185] Built NewhouseAudit (21s)
+info: NewhouseAudit.lean:190:0: Checked 2964 theorem declarations (1959 non-internal names) across 182 modules. Axioms [propext,
+ Quot.sound,
+ Classical.choice]
+Build completed successfully (185 jobs).

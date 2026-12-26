@@ -1,0 +1,3 @@
+Checked 2964 theorem declarations (1959 non-internal names) across 182 modules. Axioms [propext,
+ Quot.sound,
+ Classical.choice]

@@ -1,0 +1,3 @@
+'NewhouseClassical.classical_sink_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewhouseClassical.newhouse_diffeomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Statement check passed. All 137 referenced constants come from Lean or Mathlib.

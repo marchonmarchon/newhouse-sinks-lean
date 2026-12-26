@@ -1,0 +1,67 @@
+AffineCantor.log  AffineCantor.lean:26:23: warning: 'ring' tactic does nothing
+AffineCantor.log  AffineCantor.lean:26:23: warning: this tactic is never executed
+AffineCantor.log  AffineCantor.lean:29:24: warning: 'ring' tactic does nothing
+AffineCantor.log  AffineCantor.lean:29:24: warning: this tactic is never executed
+AmbientCrossUpdate.log  AmbientCrossUpdate.lean:36:8: warning: automatically included section variable(s) unused in theorem `AmbientCrossUpdate.update_apply`:
+AmbientCrossUpdate.log  AmbientCrossUpdate.lean:44:8: warning: automatically included section variable(s) unused in theorem `_private.AmbientCrossUpdate.0.AmbientCrossUpdate.cross_norm_bound`:
+AmbientCrossUpdate.log  AmbientCrossUpdate.lean:94:8: warning: automatically included section variable(s) unused in theorem `_private.AmbientCrossUpdate.0.AmbientCrossUpdate.cross_dist_bound`:
+ChartTransportLinear.log  ChartTransportLinear.lean:18:0: warning: automatically included section variable(s) unused in theorem `Newhouse.ManifoldTarget.transport_apply`:
+ChartTransportLinear.log  ChartTransportLinear.lean:30:0: warning: automatically included section variable(s) unused in theorem `Newhouse.ManifoldTarget.continuous_transport`:
+ChartTransportLinear.log  ChartTransportLinear.lean:51:0: warning: automatically included section variable(s) unused in theorem `Newhouse.ManifoldTarget.transport_join`:
+CrossHorseshoe.log  CrossHorseshoe.lean:31:0: warning: automatically included section variable(s) unused in theorem `CrossHorseshoe.mixed_dist`:
+CrossHorseshoe.log  CrossHorseshoe.lean:47:8: warning: automatically included section variable(s) unused in theorem `CrossHorseshoe.CrossForm.update_apply`:
+CrossHorseshoe.log  CrossHorseshoe.lean:189:0: warning: automatically included section variable(s) unused in theorem `SymbolicDensity.truncate_mem`:
+DynamicalCantor.log  DynamicalCantor.lean:317:6: warning: 'change _ = _' tactic does nothing
+FiniteBranchThickness.log  FiniteBranchThickness.lean:133:17: warning: unused variable `x`
+FiniteBranchThickness.log  FiniteBranchThickness.lean:161:0: warning: automatically included section variable(s) unused in theorem `FiniteBranchThickness.System.root_of_longer`:
+FiniteBranchThickness.log  FiniteBranchThickness.lean:208:0: warning: automatically included section variable(s) unused in theorem `FiniteBranchThickness.System.cut_inside`:
+FlexJets.log  FlexJets.lean:16:8: warning: automatically included section variable(s) unused in theorem `_private.FlexJets.0.LinkedHorseshoe.Flex.curry_one`:
+FlexProduct.log  FlexProduct.lean:60:18: warning: unused variable `hf`
+LeafHolonomy.log  LeafHolonomy.lean:15:5: warning: unused variable `hL`
+LeafTangencies.log  LeafTangencies.lean:126:0: warning: automatically included section variable(s) unused in theorem `LeafTangencies.LeafChart.crossing_of_derivative`:
+LeafTransport.log  LeafTransport.lean:138:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+LeafTransport.log  LeafTransport.lean:197:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+LocalThickness.log  LocalThickness.lean:132:21: warning: unused variable `hp`
+MovingSections.log  MovingSections.lean:39:0: warning: automatically included section variable(s) unused in theorem `NearCriticalHorseshoe.motionDomain_open`:
+MovingSections.log  MovingSections.lean:64:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+NearCriticalHorseshoe.log  NearCriticalHorseshoe.lean:149:0: warning: automatically included section variable(s) unused in theorem `NearCriticalHorseshoe.Model.inverse_eq`:
+NearCriticalSlope.log  NearCriticalSlope.lean:44:0: warning: automatically included section variable(s) unused in theorem `NearCriticalHorseshoe.induced_secants`:
+NearCriticalSlope.log  NearCriticalSlope.lean:157:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+NearCriticalSlope.log  NearCriticalSlope.lean:181:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+NearCriticalThickness.log  NearCriticalThickness.lean:229:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+NewhouseGap.log  NewhouseGap.lean:141:5: warning: unused variable `hs`
+OneSidedLeaves.log  OneSidedLeaves.lean:241:0: warning: automatically included section variable(s) unused in theorem `CrossHorseshoe.CrossForm.dual_representation`:
+RelativeSlope.log  RelativeSlope.lean:115:5: warning: unused variable `hd`
+RelativeSlope.log  RelativeSlope.lean:115:18: warning: unused variable `hA`
+RelativeSlope.log  RelativeSlope.lean:115:31: warning: unused variable `hB`
+RelativeSlope.log  RelativeSlope.lean:126:36: warning: unused variable `hH`
+RelativeSlope.log  RelativeSlope.lean:126:49: warning: unused variable `hA`
+RelativeSlope.log  RelativeSlope.lean:127:5: warning: unused variable `hd`
+RelativeSlope.log  RelativeSlope.lean:174:31: warning: unused variable `hW`
+RelativeSlope.log  RelativeSlope.lean:203:5: warning: unused variable `hK`
+RelativeSlope.log  RelativeSlope.lean:203:18: warning: unused variable `hδ`
+ReturnUnfolding.log  ReturnUnfolding.lean:45:0: warning: automatically included section variable(s) unused in theorem `Newhouse.CenteredReturn.remainder`:
+ReturnUnfolding.log  ReturnUnfolding.lean:204:0: warning: automatically included section variable(s) unused in theorem `Newhouse.Coexistence.witness`:
+RussianDiskTransport.log  RussianDiskTransport.lean:40:0: warning: automatically included section variable(s) unused in theorem `RussianDiskTransport.CrossDisk.entry_contracts`:
+RussianDiskTransport.log  RussianDiskTransport.lean:164:13: warning: unused variable `ha`
+RussianTransverseConnection.log  RussianTransverseConnection.lean:19:0: warning: automatically included section variable(s) unused in theorem `RussianTransverseConnection.graph_crossing`:
+RussianTransverseConnection.log  RussianTransverseConnection.lean:42:0: warning: automatically included section variable(s) unused in theorem `RussianTransverseConnection.local_graph_crossing`:
+RussianTransverseConnection.log  RussianTransverseConnection.lean:99:0: warning: automatically included section variable(s) unused in theorem `RussianTransverseConnection.graph_transverse`:
+RussianTransverseConnection.log  RussianTransverseConnection.lean:101:44: warning: unused variable `hk`
+SecondOrderLeaves.log  SecondOrderLeaves.lean:37:0: warning: automatically included section variable(s) unused in theorem `SmoothFixedPoint.derivative_operator_trial`:
+SecondOrderLeaves.log  SecondOrderLeaves.lean:103:0: warning: automatically included section variable(s) unused in theorem `SmoothFixedPoint.acceleration_bound`:
+SecondOrderLeaves.log  SecondOrderLeaves.lean:103:53: warning: unused variable `hP`
+SignedDistortion.log  SignedDistortion.lean:176:33: warning: unused variable `hτ`
+SinkPersistence.log  SinkPersistence.lean:66:8: warning: automatically included section variable(s) unused in theorem `_private.SinkPersistence.0.Newhouse.StateC1.fixed_on_ball`:
+SinkPersistence.log  SinkPersistence.lean:154:8: warning: automatically included section variable(s) unused in theorem `_private.SinkPersistence.0.Newhouse.eventually_distinct`:
+SinkPersistence.log  SinkPersistence.lean:237:8: warning: automatically included section variable(s) unused in theorem `_private.SinkPersistence.0.Newhouse.orbit_rotate`:
+SinkPersistence.log  SinkPersistence.lean:252:0: warning: automatically included section variable(s) unused in theorem `Newhouse.atLeast_of_infinite`:
+SmoothFixedPoint.log  SmoothFixedPoint.lean:27:0: warning: automatically included section variable(s) unused in theorem `SmoothFixedPoint.residual_bound`:
+SmoothFixedPoint.log  SmoothFixedPoint.lean:27:49: warning: unused variable `hk`
+SmoothFixedPoint.log  SmoothFixedPoint.lean:56:0: warning: automatically included section variable(s) unused in theorem `SmoothFixedPoint.tangent_bound`:
+TentThickness.log  TentThickness.lean:51:32: warning: unused variable `hj`
+TentThickness.log  TentThickness.lean:104:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+TentThickness.log  TentThickness.lean:107:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+TentThickness.log  TentThickness.lean:229:42: warning: unused variable `hj`
+TransversalContacts.log  TransversalContacts.lean:145:8: warning: automatically included section variable(s) unused in theorem `_private.TransversalContacts.0.NearCriticalHorseshoe.Model.cap_limit`:
+TransversalContacts.log  TransversalContacts.lean:152:8: warning: automatically included section variable(s) unused in theorem `_private.TransversalContacts.0.NearCriticalHorseshoe.Model.cap_tail`:

@@ -1,3 +1,4 @@
+import WhitneyTopology
 import ClassicalTheorem
 
 /-!
@@ -147,4 +148,31 @@ run_cmd do
     unless [`Init, `Std, `Lean, `Mathlib].any (fun n => n.isPrefixOf m) do
       throwError "Unexpected symbol in statement {c} from {m}"
   logInfo m!"Statement check passed. All {ci.type.getUsedConstants.size} referenced constants come from Lean or Mathlib."
+/-- The same statement for locally finite strong Whitney chart neighborhoods. -/
+theorem newhouse_whitney (E : Type u) (M : Type v)
+    [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+    [TopologicalSpace M] [T2Space M] [Nonempty M] [CompactSpace M]
+    [ChartedSpace E M] [IsManifold 𝓘(ℝ,E) ∞ M]
+    (hd : 2 ≤ Module.finrank ℝ E) (r : ℕ) (hr : 2 ≤ r) :
+    letI : TopologicalSpace (Diffeomorph 𝓘(ℝ,E) 𝓘(ℝ,E) M M r) :=
+      Newhouse.Whitney.strong.{0} r E M
+    ∃ U : Set (Diffeomorph 𝓘(ℝ,E) 𝓘(ℝ,E) M M r), IsOpen U ∧ U.Nonempty ∧
+      ∃ W : ℕ → Set U, (∀ n, IsOpen (W n)) ∧ (∀ n, Dense (W n)) ∧
+        Dense (⋂ n, W n) ∧ ∀ t ∈ ⋂ n, W n,
+          ∃ x : ℕ → M,
+            (∀ i j : ℕ, i ≠ j → ∀ a b : ℕ,
+              (⇑t.val)^[a] (x i) ≠ (⇑t.val)^[b] (x j)) ∧
+            ∀ i : ℕ, ∃ p : ℕ, 0 < p ∧ minimalPeriod (⇑t.val) (x i) = p ∧
+              (⇑t.val)^[p] (x i) = x i ∧
+              ∃ c ∈ IsManifold.maximalAtlas 𝓘(ℝ,E) ∞ M, x i ∈ c.source ∧
+                let D := fderiv ℝ (c ∘ (⇑t.val)^[p] ∘ c.symm) (c (x i))
+                ∀ ξ : ℂ, ∀ u v : E, (u ≠ 0 ∨ v ≠ 0) →
+                  D u = ξ.re • u - ξ.im • v →
+                  D v = ξ.im • u + ξ.re • v →
+                  ‖ξ‖ < 1 := by
+  rw [Newhouse.Whitney.strong_eq_coordinate]
+  exact newhouse_diffeomorphisms E M hd r hr
+
+#print axioms Newhouse.Whitney.strong_eq_coordinate
+#print axioms newhouse_whitney
 end NewhouseClassical

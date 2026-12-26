@@ -2,6 +2,8 @@
 
 26 December 2026
 
+> **Update after the original audit.** The comparison discussed below is now proved in [WhitneyTopology.lean](../WhitneyTopology.lean). See the [new verification record](../verification/README.md). The original ZIP fingerprint, counts and limitations below describe [the initial publication](https://github.com/marchonmarchon/newhouse-sinks-lean/tree/e942740fdc079ba5cc4e262f448cf6b5afd058bc).
+
 **Finding.** The public declaration faithfully states the finite-regularity existence theorem on page 9 of Sheldon Newhouse’s [Diffeomorphisms with infinitely many sinks](https://users.math.msu.edu/users/newhous7/Papers/PDF/Diffeomorphisms-with-infinitely-many-sinks.pdf), *Topology* 13 (1974), 9–18. I found no missing geometric hypothesis in the final statement. I found no earlier public mechanization of this full result in the searches described below. Priority is unconfirmed.
 
 The same AI system assisted with development and this technical audit. It provides a reproducible check independent of the package’s earlier build logs. It has no independent human referee or second proof checker.

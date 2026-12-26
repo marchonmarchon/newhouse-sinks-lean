@@ -1,5 +1,29 @@
 # Verification record
 
+## Whitney topology update
+
+[whitney.log](whitney.log) records the new checks with Lean 4.28.0 and Mathlib v4.28.0. The new module, the expanded public example and the supplemental audit were compiled against the 182 unchanged library objects from the earlier clean build. The project audit checks all 183 library modules. The kernel replay includes those modules plus the public example and the supplemental audit. The 137-constant check still applies to the original expanded declaration. The Whitney corollary deliberately names the project's strong topology.
+
+To reproduce after `lake build`, run the following in Bash at the repository root.
+
+```bash
+set -eu
+tmp=$(mktemp -d)
+export LEAN_PATH="$tmp:$(lake env printenv LEAN_PATH)"
+lean -o "$tmp/WhitneyTopology.olean" WhitneyTopology.lean
+cp examples/Classical.lean "$tmp/PublicResult.lean"
+lean --root="$tmp" -o "$tmp/PublicResult.olean" "$tmp/PublicResult.lean"
+lean -o "$tmp/Audit.olean" audit/Audit.lean
+lean NewhouseAudit.lean
+mods=()
+for f in *.lean; do
+  if [[ "$f" != NewhouseAudit.lean ]]; then mods+=("${f%.lean}"); fi
+done
+lean --run verification/Replay.lean "${mods[@]}" PublicResult Audit
+```
+
+## Original release checks before the Whitney extension
+
 Lean 4.28.0 on Linux x86-64 with Mathlib v4.28.0. The exact compiler commit is printed at the top of [clean-build.log](clean-build.log).
 
 | Check | Result |

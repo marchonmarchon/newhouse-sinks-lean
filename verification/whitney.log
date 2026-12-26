@@ -1,0 +1,11 @@
+'NewhouseClassical.classical_sink_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewhouseClassical.newhouse_diffeomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Statement check passed. All 137 referenced constants come from Lean or Mathlib.
+'Newhouse.Whitney.strong_eq_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewhouseClassical.newhouse_whitney' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audited_newhouse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 2980 theorem declarations (1973 non-internal names) across 183 modules. Axioms [propext,
+ Quot.sound,
+ Classical.choice]
+Replaying 185 modules with 2986 theorem entries.
+Kernel replay passed.

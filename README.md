@@ -11,6 +11,8 @@ The proof constructs the open set. Its hypotheses require no prescribed family o
 | File | Declaration | What to inspect |
 | --- | --- | --- |
 | [examples/Classical.lean](examples/Classical.lean) | `NewhouseClassical.newhouse_diffeomorphisms` | Full statement on Mathlib’s diffeomorphism type with explicit topology |
+| [WhitneyTopology.lean](WhitneyTopology.lean) | `Newhouse.Whitney.strong_eq_coordinate` | Equality of the strong Whitney and compact chart topologies on a compact source |
+| [examples/Classical.lean](examples/Classical.lean) | `NewhouseClassical.newhouse_whitney` | The same sink conclusion in the strong Whitney topology |
 | [ClassicalTheorem.lean](ClassicalTheorem.lean) | `Newhouse.ManifoldTarget.newhouse` | Proof of `ClassicalTarget E M` in all dimensions at least two |
 | [examples/Classical.lean](examples/Classical.lean) | `NewhouseClassical.classical_sink_cycles` | Expanded quantifiers, disjoint cycles, positive least periods and the spectral test |
 | [CompactManifold.lean](CompactManifold.lean) | `Maps`, `tests`, `isSink`, `cycles`, `Conclusion`, `ClassicalTarget` | Topology and definitions in the namespace `Newhouse.ManifoldTarget` |
@@ -22,7 +24,12 @@ The proof uses a different construction from the paper. In particular it closes 
 
 ## Topology and interpretation
 
-`Maps r E M` wraps Mathlib's `Diffeomorph 𝓘(ℝ,E) 𝓘(ℝ,E) M M r`. The chosen topology is defined directly by compact-open Cʳ forward chart tests. In **every pair of smooth charts in the maximal atlas**, take a compact set of input coordinates mapped inside the output chart. Nearby maps must stay in that chart there and the differences of coordinate derivatives of each order 0 through r must have norm less than ε on the compact set. Order zero tests values. This is the chart formulation of uniform Cʳ control on a compact manifold. The development does not invoke an identification with a separately defined metric on the diffeomorphism group.
+`Maps r E M` wraps Mathlib's `Diffeomorph 𝓘(ℝ,E) 𝓘(ℝ,E) M M r`. The chosen topology is defined directly by compact-open Cʳ forward chart tests. In **every pair of smooth charts in the maximal atlas**, take a compact set of input coordinates mapped inside the output chart. Nearby maps must stay in that chart there and the differences of coordinate derivatives of each order 0 through r must have norm less than ε on the compact set. Order zero tests values. This is the chart formulation of uniform Cʳ control on a compact manifold.
+[WhitneyTopology.lean](WhitneyTopology.lean) separately defines the **strong Whitney Cʳ topology** using simultaneous chart conditions centered at one diffeomorphism. Each compact subset of the manifold has its own pair of charts and positive tolerance. The family of compact subsets must be locally finite. Each derivative order through r must admit a uniform bound on the difference strictly below that tolerance.
+
+The proof transports compact sets between the manifold and its coordinates. Continuity of the coordinate derivatives gives a maximum on each nonempty compact set, so the original pointwise strict tests imply the uniform bounds. Single windows give one inclusion on any source. Compactness of the source gives the reverse inclusion because only finitely many windows have nonempty compact sets. The proof allows arbitrary index universes. The public corollary specializes to families indexed in `Type 0`.
+
+The comparison uses the chart definition of Whitney topology. It does not construct a metric or a jet bundle.
 
 The `W n` in the statement are open and dense in the subtype U. Their intersection is explicitly proved dense, so the assertion cannot be satisfied by an empty residual intersection. Each map there has infinitely many sink **orbits**. The expanded proof chooses representatives whose forward orbits are pairwise disjoint. The spectral condition tests real and imaginary parts of a nonzero complex eigenvector of the least-return derivative in a smooth chart.
 

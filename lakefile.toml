@@ -554,4 +554,7 @@ name = "UniformChange"
 name = "UniformSequenceJets"
 
 [[lean_lib]]
+name = "WhitneyTopology"
+
+[[lean_lib]]
 name = "NewhouseAudit"

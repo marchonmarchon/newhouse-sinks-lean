@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this version of the Lean formalization and cite Newhouse (1974) for the original theorem."
+type: software
+title: "A Lean Formalization of Newhouse’s Theorem on Diffeomorphisms with Infinitely Many Sinks"
+authors:
+  - family-names: Delfin
+    given-names: March
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/marchonmarchon/newhouse-sinks-lean"
+keywords:
+  - Lean 4
+  - dynamical systems
+  - Newhouse phenomenon
+  - formal verification
+abstract: >-
+  An AI-assisted Lean 4 formalization of the finite-regularity existence
+  theorem for infinitely many sinks on compact smooth manifolds of
+  dimension at least two. Includes a comparison of compact chart tests
+  with the strong Whitney topology and a kernel replay script.

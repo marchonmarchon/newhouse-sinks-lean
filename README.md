@@ -1,5 +1,11 @@
 # Diffeomorphisms with infinitely many sinks
 
+**March Delfin** · Version 1.0.0 · [Apache-2.0](LICENSE)
+
+*For Mosche Delfin and Mitzie Delfin.*
+
+[Manuscript](Manuscript.md) · [Printable PDF](Newhouse-Sinks.pdf) · [Citation](CITATION.cff) · [Verification workflow](https://github.com/marchonmarchon/newhouse-sinks-lean/actions/workflows/verify.yml)
+
 This Lean 4 project proves the finite-regularity existence theorem in S. E. Newhouse, [Diffeomorphisms with infinitely many sinks](https://users.math.msu.edu/users/newhous7/Papers/PDF/Diffeomorphisms-with-infinitely-many-sinks.pdf), *Topology* **13** (1974), 9–18, theorem on page 9.
 
 For each nonempty compact Hausdorff smooth manifold M without boundary, of dimension at least two, and each integer r ≥ 2, the space of Cʳ diffeomorphisms of M contains a **nonempty open set U** with a **dense Gδ subset** consisting of maps with infinitely many distinct sink orbits. Each sink is a periodic orbit for which every complex eigenvalue of the derivative of the least return has modulus strictly less than one.
@@ -53,8 +59,7 @@ The project is pinned to Lean 4.28.0 and Mathlib v4.28.0. From the project root,
 lake update
 lake exe cache get
 lake build
-lake env lean examples/Classical.lean
-lake env lean NewhouseAudit.lean
+lake env bash verification/check.sh
 ```
 
 `NewhouseClassical.newhouse_diffeomorphisms` in [examples/Classical.lean](examples/Classical.lean) states the theorem directly on Mathlib's `Diffeomorph` type and writes out all the chart tests that generate the topology. Only Lean and Mathlib vocabulary appears in this declaration's type. The proof identifies this space with the project's wrapper by a homeomorphism. An automated check at the end of that file verifies the module of origin of all 137 constants in the elaborated statement, including implicit instances. Both declarations have separate axiom checks.
@@ -90,3 +95,11 @@ To rebuild sources to a new output directory, use `python3 verify.py --out fresh
 ## Scope and provenance
 
 This is a research formalization of the main existence result of Newhouse (1974). It builds on the earlier 111-module project, which proved the relative strip theorem. The new proof uses moving strips and curved leaves. The earlier auxiliary results and examples are retained for comparison. No claim of priority or peer review is made.
+
+## Authorship and citation
+
+March Delfin directed this project. OpenAI Codex generated substantial portions of the Lean definitions and proofs, developed the verification scripts, ran the reported checks, and drafted the documentation and manuscript. The same AI system assisted with the audit. External review of the mathematical interpretation is welcome.
+
+Delfin, March. *A Lean Formalization of Newhouse’s Theorem on Diffeomorphisms with Infinitely Many Sinks*. Version 1.0.0. [Source release](https://github.com/marchonmarchon/newhouse-sinks-lean/releases/tag/v1.0.0). Cite Newhouse (1974) separately for the theorem.
+
+Copyright 2026 March Delfin. This project's original material is distributed under the [Apache License, Version 2.0](LICENSE). Dependencies retain their own licenses.
